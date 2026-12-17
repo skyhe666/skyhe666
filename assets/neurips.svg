@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="24" viewBox="0 0 134 24">
+ <title>NeurIPS 2026</title>
+ <defs><linearGradient id="g"><stop stop-color="#7045d8"/><stop offset="1" stop-color="#5535b5"/></linearGradient></defs>
+ <rect width="134" height="24" rx="6" fill="#efeaff"/>
+ <path fill="url(#g)" d="M6 0H90L84 24H6Q0 24 0 18V6Q0 0 6 0Z"/>
+ <g font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">
+ <text x="43" y="16.5" fill="#fff">NeurIPS</text>
+ <text x="110" y="16.5" fill="#46249c">2026</text></g></svg>
